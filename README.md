@@ -4,12 +4,12 @@
 
 O objetivo do projeto MED+ é desenvolver uma solução tecnológica capaz de otimizar processos administrativos e operacionais de clínicas médicas através de uma plataforma moderna, segura e escalável.
 
-• Automatizar o processo de agendamento de consultas.
-• Centralizar informações administrativas.
-• Melhorar segurança e autenticação de usuários.
-• Reduzir erros operacionais.
-• Criar uma arquitetura preparada para crescimento futuro.
-• Melhorar a experiência operacional dos usuários.
+- Automatizar o processo de agendamento de consultas.
+- Centralizar informações administrativas.
+- Melhorar segurança e autenticação de usuários.
+- Reduzir erros operacionais.
+- Criar uma arquitetura preparada para crescimento futuro.
+- Melhorar a experiência operacional dos usuários.
 
 ## 🏢Panorama da Empresa: Tecnologia e Operações:
 
